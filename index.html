@@ -17,7 +17,7 @@
       line-height: 1.5;
     }
     .container {
-      max-width: 880px;
+      max-width: 860px;
       margin: 0 auto;
     }
     .header {
@@ -52,19 +52,16 @@
     .header-links a:hover {
       background-color: #dbeafe;
     }
-    .card {
-      background-color: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      padding: 20px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
-      overflow-x: auto;
-    }
-    .footer {
-      margin-top: 12px;
-      text-align: right;
-      font-size: 0.75rem;
-      color: #6b7280;
+    /* icatwc.js が body 直下に生成するウィジェット領域を中央寄せのカードにする */
+    body > table,
+    body > div:not(.container) {
+      max-width: 860px !important;
+      margin: 0 auto !important;
+      background-color: #ffffff !important;
+      border: 1px solid #e5e7eb !important;
+      border-radius: 10px !important;
+      padding: 16px 20px !important;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
     }
   </style>
   <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
@@ -78,17 +75,10 @@
         <a href="https://jvndb.jvn.jp/" target="_blank" rel="noopener noreferrer">JVN iPedia ↗</a>
       </nav>
     </header>
-
-    <main class="card">
-      <div id="icatwidthc" title="830"></div>
-      <div id="icatheightc" title="600"></div>
-    </main>
-
-    <footer class="footer">
-      情報提供元: 独立行政法人情報処理推進機構（IPA）
-    </footer>
   </div>
 
+  <div id="icatwidthc" title="810"></div>
+  <div id="icatheightc" title="600"></div>
   <script src="https://www.ipa.go.jp/security/announce/irss/icatwc.js"></script>
 </body>
 </html>
